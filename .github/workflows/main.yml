@@ -1,0 +1,11 @@
+name: 学习 CI/CD
+
+on: [push]
+
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 打印问候语
+        run: echo "你好！这是我的第一个 CI 任务！"
